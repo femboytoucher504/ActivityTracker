@@ -1,0 +1,8 @@
+{
+  "name": "ActivityTracker",
+  "description": "Displays last message and typing activity on user profile cards.",
+  "author": "femboytoucher504",
+  "main": "index.ts",
+  "version": "1.0.0"
+}
+
